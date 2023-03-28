@@ -16,8 +16,8 @@
 ### 5. Deploy
 - This means merge PR to main
 - Run specified workflow
-  - Tag deploy version
-- deploy by cocoapods(currently only this)
+  1. Tag deployment version
+  2. deploy by cocoapods(currently only this)
 
 ### 6. Hotfix
 - 배포 중 생긴 문제
